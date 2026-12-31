@@ -16,7 +16,8 @@ A simple conversational chatbot that responds to user queries using structured c
 2. Run the main file:
    ```bash
    python "ai rule based chatbot.py"
- ```## Sample Output
+
+ ## Sample Output
 ```
 welcome!,PLease enter your name:Asmita
 Good afternoon Asmita
