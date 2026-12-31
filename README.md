@@ -14,7 +14,9 @@ A simple conversational chatbot that responds to user queries using structured c
 ## How to Run
 1. Download or clone this repository.
 2. Run the main file:
-   run
+   ```bash
+   python "ai rule based chatbot.py"
+
 ## Sample Output
 welcome!,PLease enter your name:Asmita
 Good afternoon Asmita
@@ -32,5 +34,4 @@ Please ask your question:what is python?
 Bot response: python is a popular programming language used in AI,machine learning,web development aand aoutomation.
 Please ask your question:BYE
 Bot response: Thankyou for visiting
-```bash
-   python "ai rule based chatbot.py"
+```
