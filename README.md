@@ -1,3 +1,4 @@
+
 # Rule-Based AI Chatbot
 
 A simple conversational chatbot that responds to user queries using structured conditional rules, intent matching, and keyword parsing.
@@ -8,14 +9,12 @@ A simple conversational chatbot that responds to user queries using structured c
 - Clean, easy-to-follow conversation loop
 
 ## Tech Used
-- [Python]
+- Python
 
 ## How to Run
 1. Download or clone this repository.
 2. Run the main file:
-   ```bash
-python ai rule based chatbot.py
-
+   run
 ## Sample Output
 welcome!,PLease enter your name:Asmita
 Good afternoon Asmita
@@ -33,4 +32,5 @@ Please ask your question:what is python?
 Bot response: python is a popular programming language used in AI,machine learning,web development aand aoutomation.
 Please ask your question:BYE
 Bot response: Thankyou for visiting
-   
+```bash
+   python "ai rule based chatbot.py"
